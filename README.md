@@ -1,21 +1,36 @@
-# Quant AI
+![Quant AI. Independent research in financial forecasting.](assets/quant-ai.png)
 
-Quant AI is an independent research project exploring whether machine learning can improve financial forecasts under realistic limits on what a model can know and when it can act.
+**Quant AI** is an independent research project exploring whether machine learning can improve financial forecasts under the constraints a real decision would face. The project uses simulations to study how forecasts respond to changing conditions and how software handles information that arrives late.
 
-The project combines a C++ simulation engine with statistical tests. Two questions guide the work. Could the model have made the same forecast in real time? Does it still beat a simple benchmark when market conditions change?
+A central question is easy to overlook. If a model appears to have predicted something, **could it actually have made that forecast at the time?**
 
-## A test for hindsight
+[Read the research notes (PDF)](Quant-AI-Research-Notes.pdf) · [Explore research decisions](DECISIONS.md)
 
-Imagine a price correction arriving a few seconds after a forecast. A historical dataset may already contain that correction. A model replaying the data could then use information it never had at the time.
+## A result worth questioning
 
-In a controlled replay, two simulated data streams matched up to a cutoff and differed afterward. All 27 earlier forecast records stayed identical. When a quote changed **before** the cutoff, the forecast changed too. That second check matters because a model that ignored every update would also pass the first test.
+In a simulation, we changed what happened after a forecast. **All 27 earlier forecast records stayed identical.** A program that ignored every update would pass the same check.
 
-## When the simpler model won
+Then we changed a quote the model had already received. The forecast moved. Together, the tests showed that the prototype could respond to new information while preserving its record of earlier decisions.
 
-In a separate simulation, a learned model was slow to respond to a sudden increase in volatility. A simple benchmark adapted faster and produced more accurate forecasts during the stress test. The project retained that benchmark for future comparisons.
+[Read the full note on hindsight](research/hindsight.md)
 
-## Research status
+## Research collection
 
-These are internal results from synthetic experiments. Live trading performance and profitability remain unproven.
+These short notes cover separate experiments. Each explains a result, a competing interpretation and the limits of the evidence.
 
-This repository shares selected research findings. The implementation, trading rules and underlying datasets remain private.
+| Research note | What the experiment revealed |
+| --- | --- |
+| [Can a correction change the past?](research/hindsight.md) | A corrected archive can answer a different question from the one a forecast needs. |
+| [When is a forecast on time?](research/delivery.md) | A fast calculation can still reach its intended reader too late. |
+| [Why the simpler benchmark stayed](research/stress.md) | An encouraging average obscured a weakness during a sudden shift in volatility. |
+| [Did the forecast improve, or did risk fall?](research/exposure.md) | An apparent advantage shrank when the comparison accounted for differences in exposure. |
+
+## What the project has established
+
+Controlled tests have demonstrated that a forecast can preserve its earlier history, reach a separate program and influence a simulated decision. A separate line of research has identified conditions where a learned model struggled against simpler alternatives.
+
+A difficult question remains open. Would an apparent improvement survive unfamiliar conditions and the costs of acting on it? The published experiments use synthetic inputs. They establish neither live reliability nor profitability.
+
+## About this repository
+
+This is a collection of research writing. The software, datasets and trading methods remain private. The notes summarize internal experiments and do not provide the materials needed to reproduce them.

@@ -4,7 +4,7 @@
 
 A central question is easy to overlook. If a model appears to have predicted something, **could it actually have made that forecast at the time?**
 
-[Latest research · What can a price candle tell us?](research/candles.md) · [Simulation notes (PDF)](Quant-AI-Research-Notes.pdf) · [Explore research decisions](DECISIONS.md)
+[Latest research · Can faster financial research preserve historical accuracy?](research/archives.md) · [Simulation notes (PDF)](Quant-AI-Research-Notes.pdf) · [Explore research decisions](DECISIONS.md)
 
 ## A result worth questioning
 
@@ -25,6 +25,7 @@ These short notes cover separate experiments. Each explains a result, a competin
 | [Why the simpler benchmark stayed](research/stress.md) | An encouraging average obscured a weakness during a sudden shift in volatility. |
 | [Did the forecast improve, or did risk fall?](research/exposure.md) | An apparent advantage shrank when the comparison accounted for differences in exposure. |
 | [What can a price candle tell us?](research/candles.md) | Candle shape helped estimate the size of a later price move in one historical sample. |
+| [Can faster financial research preserve historical accuracy?](research/archives.md) | Faster queries preserved the original answers and flagged gaps in revised records. |
 
 ## What the project has established
 

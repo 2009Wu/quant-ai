@@ -20,5 +20,5 @@ Would the improvement hold up in fresh sessions if we recorded each forecast usi
 
 ---
 
-[Next note · Can a correction change the past?](hindsight.md)  
+[Next note · Can faster financial research preserve historical accuracy?](archives.md)  
 [Research decisions](../DECISIONS.md) · [All research notes](../README.md#research-collection)

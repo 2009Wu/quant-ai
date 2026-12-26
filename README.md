@@ -1,10 +1,10 @@
 ![Quant AI. Independent research in financial forecasting.](assets/quant-ai.png)
 
-**Quant AI** is an independent research project exploring whether machine learning can improve financial forecasts under the constraints a real decision would face. The project uses simulations to study how forecasts respond to changing conditions and how software handles information that arrives late.
+**Quant AI** is an independent research project exploring whether machine learning can improve financial forecasts under the constraints a real decision would face. The project uses simulations and historical data to study forecast accuracy and how software handles information that arrives late.
 
 A central question is easy to overlook. If a model appears to have predicted something, **could it actually have made that forecast at the time?**
 
-[Read the research notes (PDF)](Quant-AI-Research-Notes.pdf) · [Explore research decisions](DECISIONS.md)
+[Latest research · What can a price candle tell us?](research/candles.md) · [Simulation notes (PDF)](Quant-AI-Research-Notes.pdf) · [Explore research decisions](DECISIONS.md)
 
 ## A result worth questioning
 
@@ -24,12 +24,13 @@ These short notes cover separate experiments. Each explains a result, a competin
 | [When is a forecast on time?](research/delivery.md) | A fast calculation can still reach its intended reader too late. |
 | [Why the simpler benchmark stayed](research/stress.md) | An encouraging average obscured a weakness during a sudden shift in volatility. |
 | [Did the forecast improve, or did risk fall?](research/exposure.md) | An apparent advantage shrank when the comparison accounted for differences in exposure. |
+| [What can a price candle tell us?](research/candles.md) | Candle shape helped estimate the size of a later price move in one historical sample. |
 
 ## What the project has established
 
 Controlled tests have demonstrated that a forecast can preserve its earlier history, reach a separate program and influence a simulated decision. A separate line of research has identified conditions where a learned model struggled against simpler alternatives.
 
-A difficult question remains open. Would an apparent improvement survive unfamiliar conditions and the costs of acting on it? The published experiments use synthetic inputs. They establish neither live reliability nor profitability.
+A difficult question remains open. Would an apparent improvement survive unfamiliar conditions and the costs of acting on it? Live reliability and profitability remain unproven.
 
 ## About this repository
 

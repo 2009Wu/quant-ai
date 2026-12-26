@@ -26,5 +26,5 @@ The experiment measured the total amount of resizing. It could not establish wha
 
 ---
 
-[Next note · Can a correction change the past?](hindsight.md)  
+[Next note · What can a price candle tell us?](candles.md)  
 [Research decisions](../DECISIONS.md) · [Download the collection](../Quant-AI-Research-Notes.pdf)

@@ -29,7 +29,7 @@ These short notes cover separate experiments. Each explains a result, a competin
 | [How can two matching records both be wrong?](research/agreement.md) | When every record shared the same error, a prototype allowed an extra simulated trade. |
 | [What does a stricter test miss?](research/stricter-tests.md) | A proposed test reduced false alarms but overlooked too many genuine improvements. |
 | [What happens when a forecast and its score share an error?](research/measurement.md) | A shared error favored a weaker forecast in simulation. We examined how accurate the measurements would need to be to trust the ranking. |
-| [Why can a 15-minute halt leave 14 missing bars?](research/halts.md) | A rule requiring a bar every minute would have excluded every halt day we checked. |
+| [Why can a 15-minute halt leave 14 missing bars?](research/halts.md) | A gap can affect a later forecast even when every minute in the forecast window has a record. |
 
 ## What the project has established
 

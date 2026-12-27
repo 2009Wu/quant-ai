@@ -68,7 +68,7 @@ Two forecast comparisons can show the same advantage against recorded prices and
 
 In selected sessions with market-wide trading halts, the missing bars lined up with the minutes entirely inside each pause. Excluding those sessions could skew a study away from periods of market stress.
 
-**Keep the original study on hold.** A separate design would need to distinguish documented interruptions from unexplained gaps and say how each affects the comparison.
+**Keep the original study on hold.** The proposed alternative needs evidence of when the individual security resumed trading. A volatility estimate limited to uninterrupted stretches can miss the price change across a halt.
 
 [Read about trading halts](research/halts.md)
 

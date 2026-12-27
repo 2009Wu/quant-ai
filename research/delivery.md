@@ -20,7 +20,7 @@ In one case, the calculation finished quickly and the result appeared too late. 
 
 Imagine a summary marked complete at noon that relies on a page finished at 12:01. Delivering both by 12:05 would satisfy the deadline, but the recorded order of events would still be impossible.
 
-In a separate simulation, a prototype receiver accepted that kind of timing error. A record marked a calculated value as ready before a required input was complete. A safeguard tested in isolation rejected the same example. Integration with the original receiver remains unverified.
+In a separate simulation, a prototype receiver accepted that kind of timing error. A record marked a calculated value as ready before a required input was complete. A safeguard tested in isolation rejected the example. A revised receiver later rejected it as well and kept the fallback that the reader had already confirmed.
 
 ## Where the claim stops
 

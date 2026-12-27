@@ -27,5 +27,5 @@ We rejected the proposal because it missed too many improvements. The existing r
 
 ---
 
-[Next note · Can a correction change the past?](hindsight.md)  
+[Next note · What happens when a forecast and its score share an error?](measurement.md)  
 [Research decisions](../DECISIONS.md) · [All research notes](../README.md#research-collection)

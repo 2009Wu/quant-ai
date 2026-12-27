@@ -4,7 +4,7 @@
 
 A central question is easy to overlook. If a model appears to have predicted something, **could it actually have made that forecast at the time?**
 
-[Latest research · What does a stricter test miss?](research/stricter-tests.md) · [Simulation notes (PDF)](Quant-AI-Research-Notes.pdf) · [Explore research decisions](DECISIONS.md)
+[Latest research · What happens when a forecast and its score share an error?](research/measurement.md) · [Simulation notes (PDF)](Quant-AI-Research-Notes.pdf) · [Explore research decisions](DECISIONS.md)
 
 ## A result worth questioning
 
@@ -24,10 +24,11 @@ These short notes cover separate experiments. Each explains a result, a competin
 | [When is a forecast on time?](research/delivery.md) | A forecast can meet its deadline even when the recorded sequence of events is impossible. |
 | [Why the simpler benchmark stayed](research/stress.md) | An encouraging average obscured a weakness during a sudden shift in volatility. |
 | [Did the forecast improve, or did risk fall?](research/exposure.md) | An apparent advantage shrank when the comparison accounted for differences in exposure. |
-| [What can a price candle tell us?](research/candles.md) | Candle shape helped estimate the size of a later price move in one historical sample. |
+| [What can a price candle tell us?](research/candles.md) | Candle shape improved forecasts of the size of price moves recorded in one archive. |
 | [Can faster financial research preserve historical accuracy?](research/archives.md) | Faster queries preserved the original answers and flagged gaps in revised records. |
 | [How can two matching records both be wrong?](research/agreement.md) | Two records agreed on a cash balance because both missed the same simulated purchase. |
 | [What does a stricter test miss?](research/stricter-tests.md) | A proposed test reduced false alarms but overlooked too many genuine improvements. |
+| [What happens when a forecast and its score share an error?](research/measurement.md) | In a simulation, a shared measurement error made a weaker forecast look better. |
 
 ## What the project has established
 

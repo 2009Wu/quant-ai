@@ -40,5 +40,5 @@ This calculation varies only the outcomes used for scoring. Correcting the data 
 
 ---
 
-[Next note · Can a correction change the past?](hindsight.md)  
+[Next note · Why can a 15-minute halt leave 14 missing bars?](halts.md)  
 [Research decisions](../DECISIONS.md) · [All research notes](../README.md#research-collection)

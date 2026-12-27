@@ -21,7 +21,7 @@ These short notes cover separate experiments. Each explains a result, a competin
 | Research note | What the experiment revealed |
 | --- | --- |
 | [Can a correction change the past?](research/hindsight.md) | A corrected archive can answer a different question from the one a forecast needs. |
-| [When is a forecast on time?](research/delivery.md) | A fast calculation can still reach its intended reader too late. |
+| [When is a forecast on time?](research/delivery.md) | A forecast can meet its deadline even when the recorded sequence of events is impossible. |
 | [Why the simpler benchmark stayed](research/stress.md) | An encouraging average obscured a weakness during a sudden shift in volatility. |
 | [Did the forecast improve, or did risk fall?](research/exposure.md) | An apparent advantage shrank when the comparison accounted for differences in exposure. |
 | [What can a price candle tell us?](research/candles.md) | Candle shape helped estimate the size of a later price move in one historical sample. |

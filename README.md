@@ -26,7 +26,7 @@ These short notes cover separate experiments. Each explains a result, a competin
 | [Did the forecast improve, or did risk fall?](research/exposure.md) | An apparent advantage shrank when the comparison accounted for differences in exposure. |
 | [What can a price candle tell us?](research/candles.md) | Candle shape improved forecasts of the size of price moves recorded in one archive. |
 | [Can faster financial research preserve historical accuracy?](research/archives.md) | Faster queries preserved the original answers and flagged gaps in revised records. |
-| [How can two matching records both be wrong?](research/agreement.md) | Two records agreed on a cash balance because both missed the same simulated purchase. |
+| [How can two matching records both be wrong?](research/agreement.md) | When every record shared the same error, a prototype allowed an extra simulated trade. |
 | [What does a stricter test miss?](research/stricter-tests.md) | A proposed test reduced false alarms but overlooked too many genuine improvements. |
 | [What happens when a forecast and its score share an error?](research/measurement.md) | In a simulation, a shared measurement error made a weaker forecast look better. |
 

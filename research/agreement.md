@@ -16,9 +16,13 @@ The important question was where the third record got its information. A copy of
 
 Imagine two histories. In one, the purchase never happened. In the other, it happened but every available record missed it. If the source also claims its history is complete, the records alone can look identical.
 
-We kept the check as a diagnostic. An unresolved discrepancy still prevents the prototype from treating the disputed funds as available.
+## When agreement changed a decision
 
-*This was an internal simulation. It establishes no failure rate for real account statements and provides no basis for automatic recovery. The software and test records remain private, which limits independent reproduction.*
+A follow-up simulation tested what the prototype would do next. When the records disagreed about a purchase, the prototype kept the disputed funds in reserve. When all available records shared the same false history, the prototype sometimes released funds it should have kept in reserve. In one case the prototype allowed an extra simulated trade.
+
+We kept the check as a diagnostic. It can expose a conflict between records, but it cannot tell us what every source missed.
+
+*These internal simulations establish no failure rate for real account statements and provide no basis for automatic recovery. The software and test records remain private, which limits independent reproduction.*
 
 ---
 

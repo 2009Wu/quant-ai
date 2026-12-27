@@ -16,9 +16,13 @@ We compared median times for the same calculation using the same query engine. B
 
 That makes a separate copy useful for repeated analysis. The original archive remains the reference for checking the answers.
 
+## What happens when records change?
+
+A follow-up simulation compared updating just the affected records with rebuilding the whole copy. Both produced the same answers in the cases we tested. Updating a small part saved time. We found no consistent speed advantage when changes affected the entire collection.
+
 *This internal benchmark used synthetic data. The speedup applies to the measured query. The study did not test live trading performance. The underlying data and software remain private, which limits independent reproduction.*
 
 ---
 
-[Next note · Can a correction change the past?](hindsight.md)  
+[Next note · How can two matching records both be wrong?](agreement.md)  
 [Research decisions](../DECISIONS.md) · [All research notes](../README.md#research-collection)

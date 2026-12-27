@@ -40,6 +40,22 @@ A quicker response reduced some large risk errors in simulation. The apparent im
 
 [Read about exposure](research/exposure.md)
 
+## Ask where the evidence came from
+
+Two matching records missed the same simulated purchase. A separate record exposed the omission. Its value depended on seeing the event before the loss.
+
+**Keep the check as a diagnostic.** Agreement alone cannot establish that every event was captured.
+
+[Read about matching records](research/agreement.md)
+
+## Count missed improvements
+
+A proposed research test admitted fewer weak candidates in simulations with persistent errors. It also discarded too many candidates with a known advantage.
+
+**Decline the proposed test.** The existing test remains exploratory. Its own errors in these simulations warrant caution.
+
+[Read about the statistical trade-off](research/stricter-tests.md)
+
 ---
 
 The findings here come from internal development experiments. They have not been independently replicated by an outside reviewer.

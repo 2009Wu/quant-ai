@@ -60,7 +60,7 @@ A proposed research test admitted fewer weak candidates in simulations with pers
 
 Two forecast comparisons can show the same advantage against recorded prices and opposite results against the underlying movements. We demonstrated this in constructed examples. We do not know whether either example describes the historical data.
 
-**Keep the candle finding specific to the archive.** A stronger claim needs evidence about measurement errors shared by the inputs and outcomes.
+**Keep the candle finding specific to the archive.** We derived a limit on measurement error that would preserve the ranking of the original forecasts. We could not verify that the historical errors were that small. The review recommends waiting for independent evidence about the same outcomes before investing further in this version.
 
 [Read about shared measurement errors](research/measurement.md)
 

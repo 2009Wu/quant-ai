@@ -28,7 +28,7 @@ These short notes cover separate experiments. Each explains a result, a competin
 | [Can faster financial research preserve historical accuracy?](research/archives.md) | Faster queries preserved the original answers and flagged gaps in revised records. |
 | [How can two matching records both be wrong?](research/agreement.md) | When every record shared the same error, a prototype allowed an extra simulated trade. |
 | [What does a stricter test miss?](research/stricter-tests.md) | A proposed test reduced false alarms but overlooked too many genuine improvements. |
-| [What happens when a forecast and its score share an error?](research/measurement.md) | In a simulation, a shared measurement error made a weaker forecast look better. |
+| [What happens when a forecast and its score share an error?](research/measurement.md) | A shared error favored a weaker forecast in simulation. We examined how accurate the measurements would need to be to trust the ranking. |
 
 ## What the project has established
 

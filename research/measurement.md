@@ -26,7 +26,15 @@ Using later dates for testing still leaves room for the same measurement problem
 
 The [historical candle study](candles.md) found a smaller forecast error against the movements recorded in the archive. In a separate mathematical exercise, we constructed two examples with the same recorded advantage. In one, the forecast improved against the underlying movement. In the other, it got worse.
 
-Those examples leave the direction of the underlying effect open. Resolving it would require evidence about how the outcomes were measured and how much error they could share with the inputs.
+## How accurate would the measurement need to be?
+
+In the thermometer example, the two forecasts tie at 23 degrees. If a separate instrument could establish that the temperature was below 23, we would know the 22-degree forecast was closer, even without knowing the exact temperature.
+
+Across many forecasts, it also matters where the errors occur. When two forecasts agree, correcting the outcome changes both squared errors equally. When the forecasts differ, the same correction can change which one wins.
+
+We held the original candle forecasts fixed and asked how much error in the recorded movements the comparison could tolerate. We found conditions under which the advantage would survive. We lack independent evidence that the measurements met those conditions across the study period.
+
+This calculation varies only the outcomes used for scoring. Correcting the data used to train the models or produce the forecasts could change the forecasts themselves.
 
 *These rounded rates describe one internal simulation. They do not estimate any provider’s error rate or the chance that the historical result is wrong. The software and data remain private, which limits independent reproduction.*
 
